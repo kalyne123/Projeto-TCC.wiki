@@ -15,3 +15,7 @@ https://docs.google.com/document/d/17IyaZgfJUdfH7zcs3Vo-Lf90CPaC6Em3Dz37a73j13g/
 # Plano de negócio
 
 https://docs.google.com/document/d/1jl03ynOXkEZpZJ8rveby_nwMwOiv_aRAk33XLHC86ZE/edit?usp=sharing
+
+# Vídeo Pitch
+
+https://biteable.com/watch/4281305/0c5009284ea2b00698d693b603f57de6
